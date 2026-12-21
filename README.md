@@ -1,26 +1,23 @@
-
 ![Logo](https://user77102.na.imgto.link/public/20261219/1be3890a89ef96c3366302e8-68773.avif)
 
+## 📑 Repository Description
 
-## 📑 Descripción del Repositorio
+Repository compiling the lab exercises, projects, and assignments completed in the Interface Development module during the 2026/2027 academic year.
 
-Repositorio que recopila las prácticas, proyectos y ejercicios realizados en el módulo de Desarrollo de Interfaces durante el curso académico 2026/2027.
+## 🏫 Course Information
+- **Vocational Training Program:** Higher Technician in Multi-platform Application Development (DAM)
+- **Year:** 2nd Year
+- **Educational Institution:** IES Muralla Romana
 
-## 🏫 Información del Curso
-* **Ciclo Formativo:** Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)
-* **Curso:** 2º Curso
-* **Centro Educativo:** IES Muralla Romana
+## 🛠️ Technologies and Tools
 
-## 🛠️ Tecnologías y Herramientas
+- **Languages:** C#
+- **Databases:** Microsoft Access
+- **Integrated Development Environment (IDE):** Visual Studio
 
-- **Lenguajes:** C#
-- **Bases de Datos:** Acccess
-- **Entorno de Desarrollo (IDE):** Visual Studio
-
-## 👨‍💻 Autor
+## 👨‍💻 Author
 
 Daniel Fernández Durán
 
-GitHub: https://github.com/danielfdezdu
-
-LinkedIn: https://www.linkedin.com/in/danielfdezdu/
+- GitHub: [danielfdezdu](https://github.com/danielfdezdu)
+- LinkedIn: [danielfdezdu](https://www.linkedin.com/in/danielfdezdu/)
